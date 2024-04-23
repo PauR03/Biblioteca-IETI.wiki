@@ -3,12 +3,13 @@
 ## Look&Feel
 
 ### Fondo
-![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/df3fef43-99fb-47e1-a22f-cda21fba78b5)
+![aaNqCiRN7_400x400](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/c0789668-6675-40c0-9996-7272e8f60254)
+
 
 Hemos elegido un fondo blanco para proporcionar una experiencia visual limpia y clara, con texto negro para una legibilidad óptima.
 
 ### Header
-![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/75266734-795e-405f-89fa-cfdb7a58aa97)
+![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/df3fef43-99fb-47e1-a22f-cda21fba78b5)
 
 Utilizamos un tono negro claro/gris fuerte para el header, resaltando la sección principal de la página, con texto blanco para un contraste atractivo.
 
