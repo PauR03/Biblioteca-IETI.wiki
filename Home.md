@@ -5,12 +5,12 @@
 ### Fondo
 ![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/7763d91a-4c64-4c93-b659-3e98b4edd985)
 
-Hemos elegido un fondo blanco para proporcionar una experiencia visual limpia y clara, con texto negro para una legibilidad óptima.
+Hemos elegido un fondo blanco hueso para proporcionar una experiencia visual limpia y clara, con texto negro para una legibilidad óptima.
 
 ### Header
 ![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/70031eb1-1463-42a0-9bde-cdb1e4211ee5)
 
-Utilizamos un tono negro claro/gris fuerte para el header, resaltando la sección principal de la página, con texto blanco para un contraste atractivo.
+Utilizamos un tono blanco fuerte para el header, resaltando la sección principal de la página, con texto negro para un contraste atractivo.
 
 ### Botones
 ![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/0982e06c-dc72-4a60-82dd-cb4f725db25b)
