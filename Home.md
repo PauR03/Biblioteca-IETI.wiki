@@ -3,7 +3,7 @@
 ## Look&Feel
 
 ### Fondo
-![aaNqCiRN7_400x400](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/c0789668-6675-40c0-9996-7272e8f60254)
+![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/beb8455a-12bf-4dca-95f9-cac7df3ce210)
 
 
 Hemos elegido un fondo blanco para proporcionar una experiencia visual limpia y clara, con texto negro para una legibilidad óptima.
