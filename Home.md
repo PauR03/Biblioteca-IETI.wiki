@@ -13,7 +13,7 @@ Hemos elegido un fondo blanco hueso para proporcionar una experiencia visual lim
 Utilizamos un tono blanco fuerte para el header, resaltando la sección principal de la página, con texto negro para un contraste atractivo.
 
 ### Botones
-![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/0982e06c-dc72-4a60-82dd-cb4f725db25b)
+![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/9fc9c402-58ce-49cb-abef-14dd88e4b05f)
 
 Los botones se presentan en un llamativo color azul claro, lo que los hace fácilmente distinguibles y atractivos para los usuarios. El texto en blanco garantiza una fácil lectura.
 
