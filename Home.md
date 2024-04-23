@@ -18,6 +18,6 @@ Utilizamos un tono blanco fuerte para el header, resaltando la sección principa
 Los botones se presentan en un llamativo color azul claro, lo que los hace fácilmente distinguibles y atractivos para los usuarios. El texto en blanco garantiza una fácil lectura.
 
 ### Enlaces
-![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/e8001a19-558a-493c-b961-8afe261db7a2)
+![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/e12106ac-9148-4a39-8e1b-2ee9835b8007)
 
 Los enlaces están resaltados en un agradable tono de azul, invitando a los usuarios a explorar más contenido. Este color ayuda a mantener la coherencia visual en todo el sitio.
