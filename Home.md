@@ -8,7 +8,7 @@
 Hemos elegido un fondo blanco para proporcionar una experiencia visual limpia y clara, con texto negro para una legibilidad óptima.
 
 ### Header
-![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/df3fef43-99fb-47e1-a22f-cda21fba78b5)
+![imatge](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/70031eb1-1463-42a0-9bde-cdb1e4211ee5)
 
 Utilizamos un tono negro claro/gris fuerte para el header, resaltando la sección principal de la página, con texto blanco para un contraste atractivo.
 
