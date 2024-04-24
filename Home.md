@@ -1,4 +1,4 @@
-# Benvenidos a la wiki de Biblioteca-IETI!
+# Benvenidos a la wiki de Biblioteca Mari Carmen Brito!
 
 ## Look&Feel
 
