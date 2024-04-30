@@ -44,3 +44,6 @@ Los enlaces están resaltados en un agradable tono de azul, invitando a los usua
 
 ### Editar Perfil
 ![Editar Perfil](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/e23c55af-13e6-431f-94e7-39392ef4161e)
+
+## Diagrama entitat, relació
+![entitatRelacio_ArnauMestre_PauRius](https://github.com/PauR03/Biblioteca-IETI/assets/96046002/74a35a91-b0aa-48ca-ab4f-54f90f31dd5d)
